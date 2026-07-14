@@ -10,6 +10,9 @@ I'm passionate about building modern Android applications that emphasize clean a
 
 My projects demonstrate end-to-end Android development—from UI implementation and application architecture to backend integration, local persistence, and REST API consumption. I enjoy solving real-world problems through well-structured, maintainable code while continuously improving my Android development skills.
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rudra-android-dev&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rudra-android-dev&layout=compact)
 ---
 
 ## 🛠️ Tech Stack
