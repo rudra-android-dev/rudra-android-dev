@@ -1,3 +1,5 @@
+![Rudra Pratap - Android Developer](banner.png)
+
 # Hi, I'm Rudra Pratap 👋
 
 Android Developer specializing in native Android development with Kotlin, Jetpack Compose, MVVM, Firebase, and modern Android architecture.
@@ -135,7 +137,7 @@ My goal is to become a professional Android Developer building scalable, high-qu
 **rudrasikarwar.dev@gmail.com**
 
 💼 LinkedIn:
-https://www.linkedin.com/in/YOUR-LINKEDIN
+https://www.linkedin.com/in/rudra-sikarwar
 
 💻 GitHub:
 https://github.com/rudra-android-dev
